@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1019"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#172554"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <!-- Browser chrome -->
+  <rect x="56" y="48" width="1088" height="579" rx="18" fill="#0f172a" stroke="#94a3b8" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="56" y="48" width="1088" height="48" rx="18" fill="#111824"/>
+  <rect x="56" y="78" width="1088" height="18" fill="#111824"/>
+  <circle cx="88" cy="72" r="6" fill="#ef4444"/>
+  <circle cx="110" cy="72" r="6" fill="#f59e0b"/>
+  <circle cx="132" cy="72" r="6" fill="#10b981"/>
+  <rect x="210" y="59" width="540" height="26" rx="13" fill="#0a0e14" stroke="#94a3b8" stroke-opacity="0.2"/>
+  <text x="234" y="77" fill="#94a3b8" font-family="ui-monospace, Menlo, monospace" font-size="13">youtube.com/watch?v=korean-lesson</text>
+  <rect x="936" y="58" width="182" height="28" rx="14" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="1027" y="77" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="600">CHROME EXT · MV3</text>
+
+  <!-- Video player -->
+  <rect x="88" y="122" width="690" height="410" rx="14" fill="url(#screen)" stroke="#94a3b8" stroke-opacity="0.2"/>
+  <!-- Stylized waveform / frame -->
+  <circle cx="433" cy="285" r="46" fill="#0f172a" fill-opacity="0.65" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/>
+  <polygon points="421,264 421,306 456,285" fill="#e6edf5"/>
+  <!-- Dual subtitles overlay -->
+  <rect x="136" y="388" width="594" height="106" rx="12" fill="#04070d" fill-opacity="0.82" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="433" y="429" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="700">오늘 <tspan fill="#38bdf8">날씨가</tspan> 정말 좋네요</text>
+  <line x1="210" y1="446" x2="656" y2="446" stroke="#94a3b8" stroke-opacity="0.25"/>
+  <text x="433" y="474" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="20">The weather is really nice today</text>
+  <!-- Progress bar -->
+  <rect x="108" y="512" width="650" height="5" rx="3" fill="#334155"/>
+  <rect x="108" y="512" width="290" height="5" rx="3" fill="#ef4444"/>
+
+  <!-- Caption bar below video -->
+  <rect x="88" y="548" width="690" height="52" rx="10" fill="#111824" stroke="#94a3b8" stroke-opacity="0.16"/>
+  <text x="114" y="580" fill="#e6edf5" font-family="ui-monospace, Menlo, monospace" font-size="14">SUBTITLES: <tspan fill="#38bdf8">KO (Primary)</tspan>  +  <tspan fill="#34d399">EN (Synced)</tspan></text>
+  <text x="618" y="580" fill="#94a3b8" font-family="ui-monospace, Menlo, monospace" font-size="13">Click word → Save</text>
+
+  <!-- Flashcard sidebar drawer -->
+  <rect x="802" y="122" width="310" height="478" rx="14" fill="#111824" stroke="#38bdf8" stroke-opacity="0.35"/>
+  <text x="828" y="160" fill="#7dd3fc" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700">SAVED FLASHCARDS</text>
+  <rect x="1050" y="140" width="38" height="24" rx="12" fill="#34d399" fill-opacity="0.18"/>
+  <text x="1069" y="157" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">03</text>
+
+  <!-- Card 1 -->
+  <rect x="824" y="184" width="266" height="106" rx="10" fill="#0a0e14" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="844" y="218" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">날씨</text>
+  <text x="844" y="246" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="15">weather (noun)</text>
+  <text x="844" y="272" fill="#64748b" font-family="ui-monospace, Menlo, monospace" font-size="12">Captured @ 04:12 · Active Recall</text>
+
+  <!-- Card 2 -->
+  <rect x="824" y="308" width="266" height="96" rx="10" fill="#0a0e14" stroke="#94a3b8" stroke-opacity="0.22"/>
+  <text x="844" y="342" fill="#e6edf5" font-family="system-ui, sans-serif" font-size="21" font-weight="700">정말</text>
+  <text x="844" y="368" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="15">really, truly</text>
+  <text x="844" y="391" fill="#64748b" font-family="ui-monospace, Menlo, monospace" font-size="12">Captured @ 04:12</text>
+
+  <!-- Card 3 -->
+  <rect x="824" y="422" width="266" height="96" rx="10" fill="#0a0e14" stroke="#94a3b8" stroke-opacity="0.22"/>
+  <text x="844" y="456" fill="#e6edf5" font-family="system-ui, sans-serif" font-size="21" font-weight="700">좋다</text>
+  <text x="844" y="482" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="15">to be good / nice</text>
+  <text x="844" y="505" fill="#64748b" font-family="ui-monospace, Menlo, monospace" font-size="12">Captured @ 04:13</text>
+
+  <!-- Export pill -->
+  <rect x="824" y="538" width="266" height="42" rx="9" fill="#38bdf8"/>
+  <text x="957" y="564" text-anchor="middle" fill="#051018" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700">YouTube Dual-Sub MV3</text>
+</svg>
