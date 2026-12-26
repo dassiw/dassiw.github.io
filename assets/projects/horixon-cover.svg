@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07111a"/>
+      <stop offset="55%" stop-color="#0c1724"/>
+      <stop offset="100%" stop-color="#091a1d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#34d399" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#07111a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect width="1200" height="675" fill="url(#glow)"/>
+
+  <!-- Corner telemetry brackets -->
+  <g stroke="#38bdf8" stroke-opacity="0.55" stroke-width="2" fill="none">
+    <path d="M40 70 L40 40 L70 40"/>
+    <path d="M1130 40 L1160 40 L1160 70"/>
+    <path d="M40 605 L40 635 L70 635"/>
+    <path d="M1130 635 L1160 635 L1160 605"/>
+  </g>
+
+  <!-- Top telemetry bar -->
+  <text x="86" y="64" fill="#38bdf8" font-family="ui-monospace, Menlo, monospace" font-size="16" font-weight="600">PROJECT HORIXON // AUTONOMOUS UAV ARCHITECTURE</text>
+  <rect x="860" y="42" width="276" height="32" rx="16" fill="#10b981" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.45"/>
+  <circle cx="882" cy="58" r="5" fill="#34d399"/>
+  <text x="898" y="63" fill="#6ee7b7" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="600">1ST PLACE DARYN · UNESCO</text>
+
+  <!-- Subtle radar rings -->
+  <circle cx="600" cy="332" r="210" fill="none" stroke="#38bdf8" stroke-opacity="0.11" stroke-dasharray="6 8"/>
+  <circle cx="600" cy="332" r="145" fill="none" stroke="#34d399" stroke-opacity="0.14"/>
+
+  <!-- Quadcopter schematic -->
+  <g transform="translate(600,320)">
+    <!-- Arms -->
+    <line x1="-150" y1="-95" x2="150" y2="95" stroke="#475569" stroke-width="14" stroke-linecap="round"/>
+    <line x1="150" y1="-95" x2="-150" y2="95" stroke="#475569" stroke-width="14" stroke-linecap="round"/>
+    <line x1="-150" y1="-95" x2="150" y2="95" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="3" stroke-linecap="round"/>
+    <line x1="150" y1="-95" x2="-150" y2="95" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="3" stroke-linecap="round"/>
+    <!-- Rotors -->
+    <g>
+      <circle cx="-150" cy="-95" r="54" fill="#38bdf8" fill-opacity="0.08" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="2" stroke-dasharray="10 6"/>
+      <circle cx="-150" cy="-95" r="12" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5"/>
+      <circle cx="150" cy="-95" r="54" fill="#38bdf8" fill-opacity="0.08" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="2" stroke-dasharray="10 6"/>
+      <circle cx="150" cy="-95" r="12" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5"/>
+      <circle cx="-150" cy="95" r="54" fill="#34d399" fill-opacity="0.08" stroke="#34d399" stroke-opacity="0.6" stroke-width="2" stroke-dasharray="10 6"/>
+      <circle cx="-150" cy="95" r="12" fill="#0f172a" stroke="#34d399" stroke-width="2.5"/>
+      <circle cx="150" cy="95" r="54" fill="#34d399" fill-opacity="0.08" stroke="#34d399" stroke-opacity="0.6" stroke-width="2" stroke-dasharray="10 6"/>
+      <circle cx="150" cy="95" r="12" fill="#0f172a" stroke="#34d399" stroke-width="2.5"/>
+    </g>
+    <!-- Central chassis -->
+    <rect x="-58" y="-68" width="116" height="136" rx="18" fill="#111824" stroke="#38bdf8" stroke-width="2.5"/>
+    <rect x="-40" y="-44" width="80" height="36" rx="6" fill="#0a2536" stroke="#38bdf8" stroke-opacity="0.6"/>
+    <text x="0" y="-21" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="600">RPi 5</text>
+    <rect x="-40" y="6" width="80" height="38" rx="6" fill="#0b2620" stroke="#34d399" stroke-opacity="0.6"/>
+    <text x="0" y="29" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="600">PIXHAWK</text>
+    <circle cx="0" cy="-58" r="3" fill="#34d399"/>
+    <circle cx="0" cy="58" r="4" fill="#fbbf24"/>
+  </g>
+
+  <!-- Left callout boxes -->
+  <g font-family="ui-monospace, Menlo, monospace">
+    <line x1="335" y1="265" x2="542" y2="294" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <rect x="86" y="220" width="249" height="86" rx="12" fill="#111824" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="108" y="250" fill="#7dd3fc" font-size="14" font-weight="700">COMPANION COMPUTER</text>
+    <text x="108" y="274" fill="#e6edf5" font-size="15">Raspberry Pi 5</text>
+    <text x="108" y="294" fill="#94a3b8" font-size="12">Real-time CV/AI · ArUco</text>
+
+    <line x1="335" y1="408" x2="542" y2="352" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <rect x="86" y="366" width="249" height="86" rx="12" fill="#111824" stroke="#34d399" stroke-opacity="0.45"/>
+    <text x="108" y="396" fill="#6ee7b7" font-size="14" font-weight="700">FLIGHT CONTROLLER</text>
+    <text x="108" y="420" fill="#e6edf5" font-size="15">Pixhawk 6C Mini</text>
+    <text x="108" y="440" fill="#94a3b8" font-size="12">ArduPilot / PX4 Stack</text>
+  </g>
+
+  <!-- Right callout boxes -->
+  <g font-family="ui-monospace, Menlo, monospace">
+    <line x1="865" y1="265" x2="658" y2="294" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <rect x="865" y="220" width="249" height="86" rx="12" fill="#111824" stroke="#fbbf24" stroke-opacity="0.45"/>
+    <text x="887" y="250" fill="#fcd34d" font-size="14" font-weight="700">RANGE SENSING</text>
+    <text x="887" y="274" fill="#e6edf5" font-size="15">TFmini-S LiDAR</text>
+    <text x="887" y="294" fill="#94a3b8" font-size="12">Altitude Hold &amp; Obstacles</text>
+
+    <line x1="865" y1="408" x2="658" y2="352" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <rect x="865" y="366" width="249" height="86" rx="12" fill="#111824" stroke="#94a3b8" stroke-opacity="0.35"/>
+    <text x="887" y="396" fill="#cbd5e1" font-size="14" font-weight="700">AIRFRAME &amp; LAB</text>
+    <text x="887" y="420" fill="#e6edf5" font-size="15">3D-Printed Modular</text>
+    <text x="887" y="440" fill="#94a3b8" font-size="12">w/ Nazarbayev Univ PhD Lab</text>
+  </g>
+
+  <!-- Bottom status bar -->
+  <rect x="86" y="556" width="1028" height="48" rx="10" fill="#0d131c" stroke="#94a3b8" stroke-opacity="0.18"/>
+  <text x="112" y="586" fill="#94a3b8" font-family="ui-monospace, Menlo, monospace" font-size="14">MISSION: <tspan fill="#e6edf5">Autonomous Rescue &amp; Environmental Monitoring</tspan></text>
+  <text x="720" y="586" fill="#94a3b8" font-family="ui-monospace, Menlo, monospace" font-size="14">SCOPE: <tspan fill="#7dd3fc">23 teams · 15 schools · 4 countries</tspan></text>
+</svg>
