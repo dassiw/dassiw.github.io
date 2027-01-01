@@ -100,6 +100,32 @@
       tags: ["React 18", "WebRTC / PeerJS", "HTML5 Canvas", "PNG / GIF Export"]
     },
     {
+      id: "perform",
+      title: "Perform — Focus & Timelapse App",
+      category: "web-mobile",
+      categoryLabel: "Web & Mobile",
+      period: "Dec 2026 – Present",
+      award: "React Native / Expo",
+      featured: false,
+      image: "./assets/projects/perform-cover.svg",
+      imageAlt: "Perform mobile focus camera, timelapse editor, and 13-week analytics heatmap preview",
+      gallery: [],
+      repoUrl: "https://github.com/dassiw/perform",
+      demoUrl: null,
+      demoLabel: null,
+      shortDesc:
+        "Cross-platform social focus and timelapse accountability app with adaptive camera sampling, OLED blackout power-saving, crash-safe checkpointing, analytics heatmaps, and Supabase sync.",
+      summary:
+        "Built a full-featured React Native & Expo mobile app for distraction-free studying and work accountability—combining an adaptive timelapse focus camera, flexible timers, post-session editing, analytics heatmaps, and optional social study groups backed by Supabase.",
+      highlights: [
+        "Engineered adaptive timelapse sampling (3s → 8s → 18s → 32s) with pure-black OLED blackout mode, display dimming, and 15-second crash-safe AsyncStorage session checkpointing.",
+        "Built Stopwatch, Goal Timer (gold SVG ring), and Pomodoro modes with smart leave-to-pause grace windows, local alerts, and Spotify-safe expo-audio mixing.",
+        "Created a post-session timelapse editor supporting 0.5×–4× playback speed, trimming, rotation, expo-blur privacy boxes, stickers, and 6 telemetry stat overlay presets.",
+        "Implemented a 13-week focus heatmap, sage-green weekly bar chart, 25m × 3d consistency streaks, Zen solo mode, study group leaderboards, and direct/group messaging via Supabase."
+      ],
+      tags: ["React Native", "Expo Router", "TypeScript", "Supabase", "expo-camera", "AsyncStorage"]
+    },
+    {
       id: "yt-subtitles",
       title: "YouTube Dual Subtitles + Flashcards",
       category: "web-mobile",
