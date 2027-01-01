@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070c12"/>
+      <stop offset="55%" stop-color="#0d151d"/>
+      <stop offset="100%" stop-color="#0c1714"/>
+    </linearGradient>
+    <radialGradient id="sageGlow" cx="76%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#070c12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldRing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect width="1200" height="675" fill="url(#sageGlow)"/>
+
+  <!-- Header label -->
+  <text x="72" y="64" fill="#34d399" font-family="ui-monospace, Menlo, monospace" font-size="16" font-weight="700">PERFORM // FOCUS CAMERA &amp; TIMELAPSE APP</text>
+  <rect x="868" y="42" width="260" height="32" rx="16" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-opacity="0.45"/>
+  <text x="998" y="63" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="600">REACT NATIVE · EXPO · SUPABASE</text>
+
+  <!-- Left Phone Mockup: Focus Camera -->
+  <g transform="translate(80, 108)">
+    <rect width="340" height="516" rx="34" fill="#05080d" stroke="#475569" stroke-opacity="0.55" stroke-width="3"/>
+    <rect x="118" y="14" width="104" height="22" rx="11" fill="#111824"/>
+
+    <!-- Top status pills -->
+    <rect x="24" y="54" width="132" height="28" rx="14" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="90" y="73" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700">3s→8s→18s→32s</text>
+    <rect x="196" y="54" width="120" height="28" rx="14" fill="#111824" stroke="#64748b" stroke-opacity="0.45"/>
+    <text x="256" y="73" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="600">OLED · #000</text>
+
+    <!-- Subject Tag -->
+    <rect x="118" y="102" width="104" height="28" rx="14" fill="#34d399" fill-opacity="0.16" stroke="#34d399" stroke-opacity="0.5"/>
+    <circle cx="138" cy="116" r="4" fill="#34d399"/>
+    <text x="176" y="121" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Coding</text>
+
+    <!-- Gold SVG Goal Timer Progress Ring -->
+    <g transform="translate(170, 266)">
+      <circle r="102" fill="#080d14" stroke="#1f2937" stroke-width="14"/>
+      <circle r="102" fill="none" stroke="url(#goldRing)" stroke-width="14" stroke-linecap="round"
+        stroke-dasharray="641" stroke-dashoffset="168" transform="rotate(-90)"/>
+      <text y="6" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, Menlo, monospace" font-size="40" font-weight="700">42:18</text>
+      <text y="34" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, Menlo, monospace" font-size="12">GOAL · 60:00</text>
+      <text y="54" text-anchor="middle" fill="#34d399" font-family="ui-monospace, Menlo, monospace" font-size="11">● CHECKPOINT 15s</text>
+    </g>
+
+    <!-- Controls row -->
+    <rect x="34" y="406" width="128" height="44" rx="12" fill="#111824" stroke="#94a3b8" stroke-opacity="0.28"/>
+    <text x="98" y="433" text-anchor="middle" fill="#e6edf5" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Take a Break</text>
+    <rect x="178" y="406" width="128" height="44" rx="12" fill="#fbbf24"/>
+    <text x="242" y="433" text-anchor="middle" fill="#0a0e14" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Finish</text>
+
+    <!-- Audio / focus shield footer -->
+    <text x="170" y="484" text-anchor="middle" fill="#64748b" font-family="ui-monospace, Menlo, monospace" font-size="11">Spotify-safe mix · Leave grace 6s</text>
+  </g>
+
+  <!-- Right Top Card: 13-Week Heatmap & Sage Weekly Chart -->
+  <g transform="translate(464, 108)">
+    <rect width="664" height="236" rx="18" fill="#101822" stroke="#34d399" stroke-opacity="0.35" stroke-width="1.5"/>
+    <text x="28" y="38" fill="#6ee7b7" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700">ANALYTICS &amp; CONSISTENCY</text>
+    <rect x="466" y="18" width="170" height="30" rx="15" fill="#f59e0b" fill-opacity="0.16" stroke="#fbbf24" stroke-opacity="0.5"/>
+    <text x="551" y="38" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">25m × 3d STREAK</text>
+
+    <!-- Weekly Sage Bar Chart -->
+    <g transform="translate(28, 70)">
+      <line x1="0" y1="68" x2="270" y2="68" stroke="#fbbf24" stroke-opacity="0.5" stroke-dasharray="5 4"/>
+      <rect x="6" y="54" width="26" height="76" rx="5" fill="#34d399" fill-opacity="0.78"/>
+      <rect x="45" y="28" width="26" height="102" rx="5" fill="#34d399"/>
+      <rect x="84" y="66" width="26" height="64" rx="5" fill="#34d399" fill-opacity="0.65"/>
+      <rect x="123" y="14" width="26" height="116" rx="5" fill="#6ee7b7"/>
+      <rect x="162" y="44" width="26" height="86" rx="5" fill="#34d399" fill-opacity="0.86"/>
+      <rect x="201" y="76" width="26" height="54" rx="5" fill="#34d399" fill-opacity="0.55"/>
+      <rect x="240" y="36" width="26" height="94" rx="5" fill="#34d399" fill-opacity="0.9"/>
+      <text x="135" y="148" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, Menlo, monospace" font-size="11">M    T    W    T    F    S    S</text>
+    </g>
+
+    <!-- 13-week heatmap grid -->
+    <g transform="translate(342, 72)">
+      <text x="0" y="12" fill="#94a3b8" font-family="ui-monospace, Menlo, monospace" font-size="11">13-WEEK FOCUS HEATMAP</text>
+      <g transform="translate(0, 24)">
+        <!-- Row 1 -->
+        <rect x="0" y="0" width="16" height="16" rx="4" fill="#1e293b"/>
+        <rect x="22" y="0" width="16" height="16" rx="4" fill="#065f46"/>
+        <rect x="44" y="0" width="16" height="16" rx="4" fill="#059669"/>
+        <rect x="66" y="0" width="16" height="16" rx="4" fill="#34d399"/>
+        <rect x="88" y="0" width="16" height="16" rx="4" fill="#065f46"/>
+        <rect x="110" y="0" width="16" height="16" rx="4" fill="#1e293b"/>
+        <rect x="132" y="0" width="16" height="16" rx="4" fill="#10b981"/>
+        <rect x="154" y="0" width="16" height="16" rx="4" fill="#34d399"/>
+        <rect x="176" y="0" width="16" height="16" rx="4" fill="#059669"/>
+        <rect x="198" y="0" width="16" height="16" rx="4" fill="#065f46"/>
+        <rect x="220" y="0" width="16" height="16" rx="4" fill="#34d399"/>
+        <rect x="242" y="0" width="16" height="16" rx="4" fill="#6ee7b7"/>
+        <rect x="264" y="0" width="16" height="16" rx="4" fill="#10b981"/>
+        <!-- Row 2 -->
+        <rect x="0" y="22" width="16" height="16" rx="4" fill="#065f46"/>
+        <rect x="22" y="22" width="16" height="16" rx="4" fill="#10b981"/>
+        <rect x="44" y="22" width="16" height="16" rx="4" fill="#1e293b"/>
+        <rect x="66" y="22" width="16" height="16" rx="4" fill="#059669"/>
+        <rect x="88" y="22" width="16" height="16" rx="4" fill="#34d399"/>
+        <rect x="110" y="22" width="16" height="16" rx="4" fill="#6ee7b7"/>
+        <rect x="132" y="22" width="16" height="16" rx="4" fill="#059669"/>
+        <rect x="154" y="22" width="16" height="16" rx="4" fill="#1e293b"/>
+        <rect x="176" y="22" width="16" height="16" rx="4" fill="#34d399"/>
+        <rect x="198" y="22" width="16" height="16" rx="4" fill="#6ee7b7"/>
+        <rect x="220" y="22" width="16" height="16" rx="4" fill="#059669"/>
+        <rect x="242" y="22" width="16" height="16" rx="4" fill="#10b981"/>
+        <rect x="264" y="22" width="16" height="16" rx="4" fill="#34d399"/>
+        <!-- Row 3 -->
+        <rect x="0" y="44" width="16" height="16" rx="4" fill="#059669"/>
+        <rect x="22" y="44" width="16" height="16" rx="4" fill="#1e293b"/>
+        <rect x="44" y="44" width="16" height="16" rx="4" fill="#34d399"/>
+        <rect x="66" y="44" width="16" height="16" rx="4" fill="#065f46"/>
+        <rect x="88" y="44" width="16" height="16" rx="4" fill="#10b981"/>
+        <rect x="110" y="44" width="16" height="16" rx="4" fill="#34d399"/>
+        <rect x="132" y="44" width="16" height="16" rx="4" fill="#1e293b"/>
+        <rect x="154" y="44" width="16" height="16" rx="4" fill="#065f46"/>
+        <rect x="176" y="44" width="16" height="16" rx="4" fill="#10b981"/>
+        <rect x="198" y="44" width="16" height="16" rx="4" fill="#34d399"/>
+        <rect x="220" y="44" width="16" height="16" rx="4" fill="#065f46"/>
+        <rect x="242" y="44" width="16" height="16" rx="4" fill="#6ee7b7"/>
+        <rect x="264" y="44" width="16" height="16" rx="4" fill="#059669"/>
+        <!-- Row 4 -->
+        <rect x="0" y="66" width="16" height="16" rx="4" fill="#1e293b"/>
+        <rect x="22" y="66" width="16" height="16" rx="4" fill="#059669"/>
+        <rect x="44" y="66" width="16" height="16" rx="4" fill="#10b981"/>
+        <rect x="66" y="66" width="16" height="16" rx="4" fill="#6ee7b7"/>
+        <rect x="88" y="66" width="16" height="16" rx="4" fill="#1e293b"/>
+        <rect x="110" y="66" width="16" height="16" rx="4" fill="#065f46"/>
+        <rect x="132" y="66" width="16" height="16" rx="4" fill="#34d399"/>
+        <rect x="154" y="66" width="16" height="16" rx="4" fill="#10b981"/>
+        <rect x="176" y="66" width="16" height="16" rx="4" fill="#065f46"/>
+        <rect x="198" y="66" width="16" height="16" rx="4" fill="#34d399"/>
+        <rect x="220" y="66" width="16" height="16" rx="4" fill="#10b981"/>
+        <rect x="242" y="66" width="16" height="16" rx="4" fill="#1e293b"/>
+        <rect x="264" y="66" width="16" height="16" rx="4" fill="#6ee7b7"/>
+      </g>
+      <text x="0" y="130" fill="#64748b" font-family="ui-monospace, Menlo, monospace" font-size="11">Daily · Weekly · Monthly · Vault</text>
+    </g>
+  </g>
+
+  <!-- Right Middle Card: Timelapse Editor -->
+  <g transform="translate(464, 366)">
+    <rect width="664" height="142" rx="18" fill="#101822" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5"/>
+    <text x="28" y="38" fill="#7dd3fc" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700">TIMELAPSE EDITOR &amp; SOCIAL ACCOUNTABILITY</text>
+    <text x="28" y="70" fill="#e6edf5" font-family="system-ui, sans-serif" font-size="17" font-weight="600">0.5×–4× Speed · Trim · Privacy Blur · Stickers</text>
+    <text x="28" y="96" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14">6 telemetry overlays · Intention → Outcome check-in · Zen solo mode</text>
+    <text x="28" y="120" fill="#6ee7b7" font-family="ui-monospace, Menlo, monospace" font-size="12">Study Groups · Leaderboards · Direct &amp; Group Messaging</text>
+  </g>
+
+  <!-- Right Bottom Stack Bar -->
+  <g transform="translate(464, 530)">
+    <rect width="664" height="94" rx="18" fill="#0d131c" stroke="#94a3b8" stroke-opacity="0.22"/>
+    <text x="28" y="35" fill="#94a3b8" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">ARCHITECTURE &amp; STACK</text>
+    <g font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="600">
+      <rect x="28" y="48" width="126" height="30" rx="8" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.4"/>
+      <text x="91" y="68" text-anchor="middle" fill="#7dd3fc">React Native</text>
+      <rect x="166" y="48" width="118" height="30" rx="8" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.4"/>
+      <text x="225" y="68" text-anchor="middle" fill="#6ee7b7">Expo Router</text>
+      <rect x="296" y="48" width="110" height="30" rx="8" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.4"/>
+      <text x="351" y="68" text-anchor="middle" fill="#7dd3fc">TypeScript</text>
+      <rect x="418" y="48" width="98" height="30" rx="8" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.4"/>
+      <text x="467" y="68" text-anchor="middle" fill="#6ee7b7">Supabase</text>
+      <rect x="528" y="48" width="110" height="30" rx="8" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-opacity="0.4"/>
+      <text x="583" y="68" text-anchor="middle" fill="#fde68a">expo-camera</text>
+    </g>
+  </g>
+</svg>
