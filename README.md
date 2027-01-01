@@ -9,13 +9,13 @@
 
 **Personal CS & Engineering Portfolio — Daniil (Daniel) Yugai**
 
-[Live Site](https://dassiw.github.io) · [Sections](#-sections) · [How It Works](#-how-it-works) · [Quick Start](#-quick-start) · [Structure](#-project-structure)
+[Live Site](https://dassiw.github.io) · [Routes](#-routes) · [How It Works](#-how-it-works) · [Quick Start](#-quick-start) · [Structure](#-project-structure)
 
 </div>
 
 > Year 1 BEng Intelligent Manufacturing Engineering student at **City University of Hong Kong (CityU HK)** — focused on Autonomous UAVs, Edge Computer Vision, and Full-Stack Software.
 
-This repository powers my static personal portfolio hosted on GitHub Pages. No build pipeline, no frameworks, and zero runtime dependencies — just fast, semantic HTML, custom CSS, and vanilla JavaScript.
+A minimal, `whitesmoke` editorial portfolio with a fixed dashed-border sidebar, two-column visual work grid, blur-reveal hover captions, and hash-based routing (`#/`). No build pipeline, no frameworks, and zero runtime dependencies.
 
 ---
 
@@ -24,30 +24,30 @@ This repository powers my static personal portfolio hosted on GitHub Pages. No b
 ```text
 Browser ──► GitHub Pages (dassiw.github.io)
                │
-               ├──► index.html   (semantic layout & content)
-               ├──► styles.css   (dark theme + Space Grotesk / Inter / JetBrains Mono)
-               ├──► script.js    (navigation & interactive behavior)
-               ├──► assets/      (portfolio media & icons)
+               ├──► index.html   (fixed left sidebar + hash-router mount)
+               ├──► styles.css   (whitesmoke canvas, dashed rules, blur hover)
+               ├──► script.js    (client-side #/ router & project views)
+               ├──► assets/      (project photos, screenshots & SVGs)
                └──► CV_YUGAI_Daniil.pdf  (direct CV download)
 ```
 
 ---
 
-## Sections
+## Routes
 
-| Section | What's Inside |
+| Route | What's Inside |
 | --- | --- |
-| **Projects** | Featured work across autonomous UAVs, edge AI, and software |
-| **Experience** | Engineering roles, research, and technical background |
-| **Skills** | Languages, tooling, hardware, and frameworks |
-| **Education** | CityU HK — BEng Intelligent Manufacturing Engineering |
-| **Contact & CV** | Social links and one-click download of `CV_YUGAI_Daniil.pdf` |
+| `#/` | **Work** — 2-column visual project grid with blur-reveal hover captions |
+| `#/<project-id>` | **Project Details** — full prose, gallery images, highlights, stack & links (`horixon`, `hanflow`, `purikura`, `perform`, `yt-subtitles`, `sye2066`) |
+| `#/info` | **Info** — bio, CV & GitHub links, click-to-copy emails, skills, languages, interests & colophon |
+| `#/experience` | **Experience** — leadership, research, tutoring & engineering timeline |
+| `#/credentials` | **Credentials** — CityU HK & NIS education, certifications, hackathons & olympiads |
 
 ---
 
 ## Quick Start
 
-Open `index.html` directly, or serve locally:
+Serve locally (recommended):
 
 ```bash
 # Using Python
@@ -64,10 +64,10 @@ npx serve .
 
 ```text
 dassiw.github.io/
-├── index.html             # Portfolio markup & metadata
-├── styles.css             # Dark-theme styling & responsive layout
-├── script.js              # Client-side interactivity
-├── assets/                # Images and static media
+├── index.html             # Sidebar shell & main mount point
+├── styles.css             # Editorial whitesmoke theme & responsive rules
+├── script.js              # Hash router, project data & view renderers
+├── assets/projects/       # Project photos, screenshots & SVGs
 ├── CV_YUGAI_Daniil.pdf    # Downloadable resume
 └── README.md
 ```
@@ -77,5 +77,5 @@ dassiw.github.io/
 ## Tech Stack
 
 - **HTML5 / CSS3 / Vanilla JavaScript** — zero build step, instant loads
-- **Typography** — Space Grotesk, Inter, and JetBrains Mono via Google Fonts
+- **Typography** — IBM Plex Sans, Courier Prime, and Pixelify Sans via Google Fonts
 - **Hosting** — GitHub Pages (`main` branch)
