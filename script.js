@@ -125,31 +125,6 @@
       tags: ["Chrome Extensions (MV3)", "JavaScript", "Browser APIs", "EdTech"]
     },
     {
-      id: "nyas-ethical-ai",
-      title: "Ethical AI & Telegram Chatbot",
-      category: "uav-ai",
-      categoryLabel: "UAV & AI",
-      period: "Aug 2024 – Jun 2025",
-      award: "NYAS Junior Academy",
-      featured: false,
-      image: "./assets/projects/nyas-ai-cover.svg",
-      imageAlt: "Ethical AI research and Telegram chatbot prototype preview",
-      gallery: [],
-      repoUrl: "https://github.com/dassiw",
-      demoUrl: null,
-      demoLabel: null,
-      shortDesc:
-        "International research on algorithmic bias and responsible AI deployment, paired with an interactive Telegram AI chatbot built with global peers.",
-      summary:
-        "Developed as an International Research Member of The New York Academy of Sciences (The Junior Academy) during the Ethical AI Challenge.",
-      highlights: [
-        "Researched algorithmic bias and responsible AI deployment alongside international teammates.",
-        "Integrated an interactive AI chatbot on Telegram as a working prototype.",
-        "Coordinated agile task allocation across multiple international time zones."
-      ],
-      tags: ["Python", "AI Chatbot", "Telegram API", "Ethical AI", "Research"]
-    },
-    {
       id: "sye2066",
       title: "Startup Process Modeling & Redesign",
       category: "systems",
